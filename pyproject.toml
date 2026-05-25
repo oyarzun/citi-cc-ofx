@@ -1,0 +1,7 @@
+[project]
+name = "citi-cc-ofx"
+version = "0.1.0"
+description = "Fixes CitiBank Credit Card OFX files"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
